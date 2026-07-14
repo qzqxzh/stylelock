@@ -1,0 +1,21 @@
+{
+  "required": ["Room is not empty, correct furnitures/items placement",
+               "balanced negative space (not overcrowded, not empty)",
+               "clear, coherent color palette (dominant + secondary + accent)",
+               "furniture scaled to the room's actual proportions",
+               "unobstructed walking paths and door/drawer clearance",
+               "mixed consistent style/theme throughout",
+               "a single clear focal point the layout builds around",
+               "mix of complementary textures and materials",
+               "well-integrated storage"],
+  "forbidden": ["clashing colors with no unifying palette",
+                "blocked doors, windows, or walkways",
+                "furniture disproportionate to the room (too large or too small)",
+                "single flat overhead light with no layering",
+                "visible clutter, cables, or disorganized storage",
+                "mixed styles with no cohesive logic",
+                "competing or absent focal points"],
+  "must_preserve": ["the room's real dimensions and architectural features (windows, doors, load-bearing walls)",
+                     "the room's intended function",
+                     "realistic scale between furniture and the space"]
+}

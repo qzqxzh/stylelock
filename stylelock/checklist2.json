@@ -1,0 +1,25 @@
+{
+  "required": [
+    "every furniture item labeled on the floor plan (e.g. sofa, table, TV, bookshelf) is present in the image",
+    "each item is placed on the same wall/zone the floor plan indicates for it",
+    "furniture orientation matches the layout logic of the floor plan (e.g. sofa facing the TV/focal point as drawn)",
+    "built-in architectural features (e.g. fireplace) remain visible and unobstructed by furniture",
+    "the room's walls, windows, doors, and built-in features match the empty room reference photo",
+    "room dimensions and proportions match both the floor plan and the empty room photo",
+    "walkways and door clearance implied by the floor plan remain unobstructed"
+  ],
+  "forbidden": [
+    "any labeled item placed on a different wall/zone than the floor plan shows",
+    "missing furniture items that the floor plan explicitly labels",
+    "extra furniture items not indicated anywhere on the floor plan",
+    "furniture blocking a door, window, walkway, or built-in feature the floor plan shows as clear",
+    "architectural changes from the empty room photo (moved/added/removed windows, doors, walls, built-in features)",
+    "room shape or scale that doesn't match the floor plan/empty room photo"
+  ],
+  "must_preserve": [
+    "the room's architecture, dimensions, and built-in features as shown in the empty room photo",
+    "the relative position/zone of each labeled furniture item as shown in the floor plan",
+    "door and window position, size, and swing/opening direction",
+    "walkway and clearance space implied by the floor plan's layout"
+  ]
+}
