@@ -1,0 +1,87 @@
+
+===== style: scandinavian =====
+[design] furnish instruction: Keep the exact camera angle, room shape, walls, windows, fireplace, floor and lighting unchanged. Add a three-seat sofa in light oak wood with soft, cream-colored linen upholstery along the left wall,...
+[design] furnishing candidate 0 (seed 42, denoise 0.55)...
+  ...queued (queue position 1); waiting 2s
+  ...running (queue position None); waiting 4s
+  ...running (queue position None); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 0: placement 10.0, preservation 10.0, total 10.0
+[design]   issues: []
+[design] furnishing candidate 1 (seed 777, denoise 0.55)...
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+  ...running (queue position None); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 1: placement 10.0, preservation 10.0, total 10.0
+[design]   issues: []
+[design] accepted at placement 10.0 / preservation 10.0 — no more edits.
+[design] BEST: img/runs/exp_style_scandinavian/furnish_candidate_0_seed42.png (placement 10.0, preservation 10.0, total 10.0)
+
+===== style: industrial =====
+[design] furnish instruction: Keep the exact camera angle, room shape, walls, windows, fireplace, floor, and lighting unchanged. Add a large, low-profile sofa with black metal legs and rich brown leather upholstery along the left ...
+[design] furnishing candidate 0 (seed 42, denoise 0.55)...
+  ...queued (queue position 1); waiting 2s
+  ...queued (queue position 1); waiting 4s
+  ...queued (queue position 1); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 0: placement 10.0, preservation 10.0, total 10.0
+[design]   issues: []
+[design] furnishing candidate 1 (seed 777, denoise 0.55)...
+  ...queued (queue position 1); waiting 2s
+  ...queued (queue position 1); waiting 4s
+  ...queued (queue position 1); waiting 8s
+  ...queued (queue position 1); waiting 15s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 1: placement 7.5, preservation 10.0, total 8.88
+[design]   issues: ['Sofa is not placed along the left wall as shown in the plan; it is floating in the room facing the TV.', 'Bookshelf is not visible, but it is expected to be on the door wall which is behind the camera, so this is not penalized.']
+[design] accepted at placement 10.0 / preservation 10.0 — no more edits.
+[design] BEST: img/runs/exp_style_industrial/furnish_candidate_0_seed42.png (placement 10.0, preservation 10.0, total 10.0)
+
+===== style: japandi =====
+[design] furnish instruction: Keep the exact camera angle, room shape, walls, windows, fireplace, floor, and lighting unchanged. Add a low, clean-lined wooden sofa in a warm taupe fabric along the left wall, facing right toward th...
+[design] furnishing candidate 0 (seed 42, denoise 0.55)...
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+  ...running (queue position None); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 0: placement 10.0, preservation 10.0, total 10.0
+[design]   issues: []
+[design] furnishing candidate 1 (seed 777, denoise 0.55)...
+  ...queued (queue position 1); waiting 2s
+  ...running (queue position None); waiting 4s
+  ...running (queue position None); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 1: placement 10.0, preservation 10.0, total 10.0
+[design]   issues: []
+[design] accepted at placement 10.0 / preservation 10.0 — no more edits.
+[design] BEST: img/runs/exp_style_japandi/furnish_candidate_0_seed42.png (placement 10.0, preservation 10.0, total 10.0)
+{
+  "scandinavian": {
+    "style": "warm Scandinavian \u2014 light oak wood, wool and linen textiles, cream, sage and soft gray tones, cozy and bright",
+    "best": "img/runs/exp_style_scandinavian/furnish_candidate_0_seed42.png",
+    "placement": 10.0,
+    "preservation": 10.0
+  },
+  "industrial": {
+    "style": "dark industrial loft \u2014 black metal frames, brown leather, walnut wood, charcoal and rust tones, moody lighting",
+    "best": "img/runs/exp_style_industrial/furnish_candidate_0_seed42.png",
+    "placement": 10.0,
+    "preservation": 10.0
+  },
+  "japandi": {
+    "style": "japandi \u2014 low clean-lined wooden furniture, muted earth tones, beige and warm taupe, minimal and serene",
+    "best": "img/runs/exp_style_japandi/furnish_candidate_0_seed42.png",
+    "placement": 10.0,
+    "preservation": 10.0
+  }
+}

@@ -1,3 +1,10 @@
-from generation_empty_room import generate_image_emptyroom
+from empty_room_stage import generate_best_empty_room
 
-generate_image_emptyroom(floorplan_path="img/floor_plan_1.png", checklist1="checklist1.json", out_path="img/emptyroom.png")
+# floor plan -> empty room, best-of-N one-shot generations scored on
+# structure + emptiness (no edit loop)
+best_path, report = generate_best_empty_room(
+    floorplan_path="img/floor_plan_1.png",
+    out_dir="img/runs/empty_test",
+    n_candidates=4,
+)
+print("best empty room:", best_path)

@@ -1,0 +1,27 @@
+[design] furnish instruction: Keep the exact camera angle, room shape, walls, windows, floor, and lighting unchanged. Add a large rectangular conference table in the center of the room, oriented parallel to the back wall. Place th...
+[design] furnishing candidate 0 (seed 3333, denoise 0.55)...
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+  ...running (queue position None); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 0: placement 2.727272727272727, preservation 4.0, total 3.43
+[design]   issues: ['Only six chairs are present around the conference table instead of eight as shown on the plan.', 'Chairs are not positioned on the short ends of the table as indicated on the plan.', 'TV and outlets appeared on back wall.', 'Whiteboard appeared on right wall.']
+[design] furnishing candidate 1 (seed 9999, denoise 0.55)...
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+  ...running (queue position None); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 1: placement 7.5, preservation 4.0, total 5.58
+[design]   issues: ['There are only six chairs visible around the conference table instead of the eight shown on the plan.', 'Chairs are not placed on the left and right sides of the table as indicated on the plan.', 'TV and shelf appeared on back wall (not present in empty room).', 'Whiteboard appeared on right wall (not present in empty room).']
+[design] fix round 1: Keep the camera angle, room architecture, windows, fireplace, floor, lighting and all correctly placed furniture unchanged; add two matching chairs to the left and right sides of the conference table ...
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+  ...running (queue position None); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] round 1: placement 10.0, preservation 4.0, total 6.7 (best so far 5.58)
+[design] round 1 becomes the new best.
+[design] BEST: img/runs/exp_fp9_meeting/redo/fix_round_1.png (placement 10.0, preservation 4.0, total 6.7)
+redo best: img/runs/exp_fp9_meeting/redo/fix_round_1.png

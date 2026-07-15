@@ -1,0 +1,34 @@
+=== stylelock floor-plan pipeline → img/runs/exp_fp1_default ===
+[empty] prompt variant 0: Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 10 feet wide and 12 feet deep. There are two wi...
+[empty] prompt variant 1: Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 10 feet wide and 12 feet deep. The far wall fea...
+[empty] generating candidate 0 (seed 101, prompt variant 0)...
+Submitting generate job with body: {'prompt': 'Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 10 feet wide and 12 feet deep. There are two windows and a built-in brick fireplace centered on the far/back wall. The left wall and right wall have no windows or features. Completely empty room, bare walls, bare floor, no furniture, no curtains, no rugs, no plants, no wall art, no doors visible. Plain white walls, light wood floor, soft natural daylight, eye-level view.', 'negative_prompt': 'furniture, sofa, couch, chair, table, bed, shelf, bookshelf, cabinet, TV, rug, carpet, curtains, plants, artwork, paintings, lamp, chandelier, decorations, clutter, people, door, text, watermark, blurry, distorted geometry', 'width': 1024, 'height': 1024, 'steps': 50, 'cfg_scale': 4.0, 'seed': 101, 'queue': 'interactive', 'metadata': {'experiment_id': 'experiment_stylelock'}}
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+[empty] candidate 0: structure 10.0, emptiness 10.0, total 10.0 | issues: []
+[empty] candidate 0 clears the early-stop bar, stopping the search.
+[empty] BEST: img/runs/exp_fp1_default/empty_candidate_0_seed101.png (structure 10.0, emptiness 10.0, total 10.0)
+[design] furnish instruction: Keep the exact camera angle, room shape, walls, windows, fireplace, floor and lighting unchanged. Add a sofa along the left wall, facing right toward the center of the room. Place a rectangular table ...
+[design] furnishing candidate 0 (seed 42, denoise 0.55)...
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+  ...running (queue position None); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 0: placement 10.0, preservation 10.0, total 10.0
+[design]   issues: []
+[design] furnishing candidate 1 (seed 777, denoise 0.55)...
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+  ...running (queue position None); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 1: placement 10.0, preservation 10.0, total 10.0
+[design]   issues: []
+[design] accepted at placement 10.0 / preservation 10.0 — no more edits.
+[design] BEST: img/runs/exp_fp1_default/furnish_candidate_0_seed42.png (placement 10.0, preservation 10.0, total 10.0)
+
+=== pipeline done in 157.9s ===
+empty room : structure 10.0 / emptiness 10.0  → img/runs/exp_fp1_default/final_empty_room.png
+design     : placement 10.0 / preservation 10.0  → img/runs/exp_fp1_default/final_design.png
+report     : img/runs/exp_fp1_default/pipeline_report.json

@@ -1,25 +1,20 @@
-import srp_client as api  
+import srp_client as api
 
-def run_edit(image_path, instruction, out_path, seed=42, denoising_strength=0.5):
-    file_id = api.upload(image_path)
-
-    res, path = api.edit_image(
-        instruction, [file_id],
+def run_generate(instruction, out_path, seed=42, negative_prompt=""):
+    res, path = api.generate_image(
+        instruction,
         out_path=out_path,
         seed=seed,
-        denoising_strength=denoising_strength,
+        negative_prompt=negative_prompt,
     )
-
     api.log_run({
-        "input": image_path,
         "output": out_path,
         "instruction": instruction,
         "seed": seed,
-        "denoising_strength": denoising_strength,
     })
     return path
 
-def run_edit_with_floorplan(image_path, instruction, out_path, seed=42, denoising_strength=0.5):
+def run_edit(image_path, instruction, out_path, seed=42, denoising_strength=0.5, negative_prompt=""):
     file_id = api.upload(image_path)
 
     res, path = api.edit_image(
@@ -27,6 +22,7 @@ def run_edit_with_floorplan(image_path, instruction, out_path, seed=42, denoisin
         out_path=out_path,
         seed=seed,
         denoising_strength=denoising_strength,
+        negative_prompt=negative_prompt,
     )
 
     api.log_run({
@@ -40,16 +36,4 @@ def run_edit_with_floorplan(image_path, instruction, out_path, seed=42, denoisin
 
 
 def run_empty_room_generation_with_floorplan(instruction, out_path, seed=42):
-
-    res, path = api.generate_image(
-        instruction,
-        out_path=out_path,
-        seed=seed,
-    )
-
-    api.log_run({
-        "output": out_path,
-        "instruction": instruction,
-        "seed": seed,
-    })
-    return path
+    return run_generate(instruction, out_path, seed=seed)

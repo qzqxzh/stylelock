@@ -1,2 +1,5 @@
 env.sh
 .env
+__pycache__/
+img/runs/
+.env.py

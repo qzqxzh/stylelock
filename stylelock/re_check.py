@@ -1,9 +1,8 @@
 from analyzer import analyze, analyze_structure
 from edit_plan_generator import edit_plan_generator
-from run_edit import run_edit, run_edit_with_floorplan
+from run_edit import run_edit
 from helpers import look_at_image
 from srp_client import log_run
-from test_img_generation import generate_image_emptyroom
 def stylelock(image_path, checklist, max_edits=3, out_path="img/stylelock_output.png"):
     calls = 0
     first_image_path = image_path

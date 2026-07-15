@@ -49,22 +49,5 @@ def analyze_structure(image_path_1, image_path_2):
     print(f"analyze: score {result['score']}")   
     return result
 
-def analyze_floorplan(image_path, floorplan_path, checklist):
-    prompt = f"""
-    check placements of furniture and decor in floor plan, and grade were all furniture placed correctly according to floor plan, returning which required items pass and which forbidden ones present, give a true/false response for each checklist item.
-    provide only the json output, no other text. the json should have the following structure:
-    example:
-    {{"required_pass": [true, false, ... N items], "forbidden_present": [true, false, ... M items], "fails": ["background is busy"]}}
-
-    checklist:\n{checklist_to_text(checklist)}
-    """
-    img1 = Image.open(image_path)
-    img2 = Image.open(floorplan_path)
-    img1.save("img/tmp_img_empty.jpg")
-    img2.save("img/tmp_img_floorplan.jpg")
-    text = look_at_images(["img/tmp_img_empty.jpg", "img/tmp_img_floorplan.jpg"], prompt, max_tokens=10000)
-    print(f"text {text}")
-    result = extract_json(text)
-    result["score"] = sum(result["required_pass"])
-    print(f"analyze: score {result['score']}, required_pass {result['required_pass']}, forbidden_present {result['forbidden_present']}, fails {result['fails']}")   
-    return result
+# The floor-plan path no longer grades with checklists — see scoring.py
+# (two-score judges) and design_stage.py / empty_room_stage.py.

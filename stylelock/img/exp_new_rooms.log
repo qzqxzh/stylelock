@@ -1,0 +1,157 @@
+
+########## exp_fp6_bedroom: {'floorplan_path': 'img/floor_plan_6.png'} ##########
+=== stylelock floor-plan pipeline → img/runs/exp_fp6_bedroom ===
+[empty] prompt variant 0: Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 12 feet wide and 11 feet deep. There are two wi...
+[empty] prompt variant 1: Photorealistic wide-angle interior photograph of a completely empty room, roughly rectangular in shape, approximately 12 feet wide and 11 feet deep. The far wal...
+[empty] generating candidate 0 (seed 101, prompt variant 0)...
+Submitting generate job with body: {'prompt': 'Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 12 feet wide and 11 feet deep. There are two windows on the back wall and one window on the left wall. Completely empty room, bare walls, bare floor, no furniture, no curtains, no rugs, no plants, no wall art, no doors visible. Plain white walls, light wood floor, soft natural daylight, eye-level view.', 'negative_prompt': 'furniture, sofa, couch, chair, table, bed, shelf, bookshelf, cabinet, TV, rug, carpet, curtains, plants, artwork, paintings, lamp, chandelier, decorations, clutter, people, door, text, watermark, blurry, distorted geometry', 'width': 1024, 'height': 1024, 'steps': 50, 'cfg_scale': 4.0, 'seed': 101, 'queue': 'interactive', 'metadata': {'experiment_id': 'experiment_stylelock'}}
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+[empty] candidate 0: structure 7.0, emptiness 10.0, total 8.2 | issues: ['Left wall window missing in photo.']
+[empty] generating candidate 1 (seed 202, prompt variant 1)...
+Submitting generate job with body: {'prompt': 'Photorealistic wide-angle interior photograph of a completely empty room, roughly rectangular in shape, approximately 12 feet wide and 11 feet deep. The far wall features two windows, evenly spaced. The left wall has one window positioned toward the back. The right wall has no windows or architectural features. Completely empty room, bare walls, bare floor, no furniture, no curtains, no rugs, no plants, no wall art, no doors visible; plain white walls, light wood floor, soft natural daylight, eye-level view.', 'negative_prompt': 'furniture, sofa, couch, chair, table, bed, shelf, bookshelf, cabinet, TV, rug, carpet, curtains, plants, artwork, paintings, lamp, chandelier, decorations, clutter, people, door, text, watermark, blurry, distorted geometry', 'width': 1024, 'height': 1024, 'steps': 50, 'cfg_scale': 4.0, 'seed': 202, 'queue': 'interactive', 'metadata': {'experiment_id': 'experiment_stylelock'}}
+  ...queued (queue position 1); waiting 2s
+  ...queued (queue position 1); waiting 4s
+  ...queued (queue position 1); waiting 8s
+  ...queued (queue position 1); waiting 15s
+  ...queued (queue position 1); waiting 15s
+[empty] candidate 1: structure 7.0, emptiness 10.0, total 8.2 | issues: ['Left wall window from plan is missing in the photo.']
+[empty] generating candidate 2 (seed 303, prompt variant 0)...
+Submitting generate job with body: {'prompt': 'Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 12 feet wide and 11 feet deep. There are two windows on the back wall and one window on the left wall. Completely empty room, bare walls, bare floor, no furniture, no curtains, no rugs, no plants, no wall art, no doors visible. Plain white walls, light wood floor, soft natural daylight, eye-level view.', 'negative_prompt': 'furniture, sofa, couch, chair, table, bed, shelf, bookshelf, cabinet, TV, rug, carpet, curtains, plants, artwork, paintings, lamp, chandelier, decorations, clutter, people, door, text, watermark, blurry, distorted geometry', 'width': 1024, 'height': 1024, 'steps': 50, 'cfg_scale': 4.0, 'seed': 303, 'queue': 'interactive', 'metadata': {'experiment_id': 'experiment_stylelock'}}
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+[empty] candidate 2: structure 7.0, emptiness 10.0, total 8.2 | issues: ['Left wall window missing in photo.']
+[empty] generating candidate 3 (seed 404, prompt variant 1)...
+Submitting generate job with body: {'prompt': 'Photorealistic wide-angle interior photograph of a completely empty room, roughly rectangular in shape, approximately 12 feet wide and 11 feet deep. The far wall features two windows, evenly spaced. The left wall has one window positioned toward the back. The right wall has no windows or architectural features. Completely empty room, bare walls, bare floor, no furniture, no curtains, no rugs, no plants, no wall art, no doors visible; plain white walls, light wood floor, soft natural daylight, eye-level view.', 'negative_prompt': 'furniture, sofa, couch, chair, table, bed, shelf, bookshelf, cabinet, TV, rug, carpet, curtains, plants, artwork, paintings, lamp, chandelier, decorations, clutter, people, door, text, watermark, blurry, distorted geometry', 'width': 1024, 'height': 1024, 'steps': 50, 'cfg_scale': 4.0, 'seed': 404, 'queue': 'interactive', 'metadata': {'experiment_id': 'experiment_stylelock'}}
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+[empty] candidate 3: structure 7.0, emptiness 10.0, total 8.2 | issues: ['The left wall in the photo is blank, but the floor plan shows a window on this wall.']
+  tiebreak: A — Photo A matches the floor plan's structure with two windows on the far wall and shows an empty room as required.
+[empty] BEST: img/runs/exp_fp6_bedroom/empty_candidate_0_seed101.png (structure 7.0, emptiness 10.0, total 8.2)
+[design] furnish instruction: Keep the exact camera angle, room shape, walls, windows, floor and lighting unchanged. Add a bed centered on the back wall between the two windows, with two nightstands—one on each side of the bed. Pl...
+[design] furnishing candidate 0 (seed 42, denoise 0.55)...
+  ...queued (queue position 1); waiting 2s
+  ...queued (queue position 1); waiting 4s
+  ...queued (queue position 1); waiting 8s
+  ...queued (queue position 1); waiting 15s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 0: placement 10.0, preservation 10.0, total 10.0
+[design]   issues: []
+[design] furnishing candidate 1 (seed 777, denoise 0.55)...
+  ...queued (queue position 1); waiting 2s
+  ...queued (queue position 1); waiting 4s
+  ...running (queue position None); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 1: placement 10.0, preservation 10.0, total 10.0
+[design]   issues: []
+[design] accepted at placement 10.0 / preservation 10.0 — no more edits.
+[design] BEST: img/runs/exp_fp6_bedroom/furnish_candidate_0_seed42.png (placement 10.0, preservation 10.0, total 10.0)
+
+=== pipeline done in 311.6s ===
+empty room : structure 7.0 / emptiness 10.0  → img/runs/exp_fp6_bedroom/final_empty_room.png
+design     : placement 10.0 / preservation 10.0  → img/runs/exp_fp6_bedroom/final_design.png
+report     : img/runs/exp_fp6_bedroom/pipeline_report.json
+
+summary updated → img/runs/experiments_summary.json
+
+########## exp_fp7_kitchen: {'floorplan_path': 'img/floor_plan_7.png'} ##########
+=== stylelock floor-plan pipeline → img/runs/exp_fp7_kitchen ===
+[empty] prompt variant 0: Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 14 feet wide and 12 feet deep. The far/back wal...
+[empty] prompt variant 1: Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 14 feet wide and 12 feet deep. The far wall fea...
+[empty] generating candidate 0 (seed 101, prompt variant 0)...
+Submitting generate job with body: {'prompt': 'Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 14 feet wide and 12 feet deep. The far/back wall has two windows. The right wall has one window. The left wall and the right wall have no other features. Completely empty room, bare walls, bare floor, no furniture, no curtains, no rugs, no plants, no wall art, no doors visible. Plain white walls, light wood floor, soft natural daylight, eye-level view.', 'negative_prompt': 'furniture, sofa, couch, chair, table, bed, shelf, bookshelf, cabinet, TV, rug, carpet, curtains, plants, artwork, paintings, lamp, chandelier, decorations, clutter, people, door, text, watermark, blurry, distorted geometry', 'width': 1024, 'height': 1024, 'steps': 50, 'cfg_scale': 4.0, 'seed': 101, 'queue': 'interactive', 'metadata': {'experiment_id': 'experiment_stylelock'}}
+  ...queued (queue position 1); waiting 2s
+  ...queued (queue position 1); waiting 4s
+  ...queued (queue position 1); waiting 8s
+  ...running (queue position None); waiting 15s
+[empty] candidate 0: structure 4.0, emptiness 10.0, total 6.4 | issues: ['Kitchen counter, sink, and stove missing from back wall.', 'Fridge missing from left wall.', 'Window missing from right wall.']
+[empty] generating candidate 1 (seed 202, prompt variant 1)...
+Submitting generate job with body: {'prompt': 'Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 14 feet wide and 12 feet deep. The far wall features two windows spaced apart. The left wall is solid with no windows or other features. The right wall has one window. Completely empty room, bare walls, bare floor, no furniture, no curtains, no rugs, no plants, no wall art, no doors visible. Plain white walls, light wood floor, soft natural daylight, eye-level view.', 'negative_prompt': 'furniture, sofa, couch, chair, table, bed, shelf, bookshelf, cabinet, TV, rug, carpet, curtains, plants, artwork, paintings, lamp, chandelier, decorations, clutter, people, door, text, watermark, blurry, distorted geometry', 'width': 1024, 'height': 1024, 'steps': 50, 'cfg_scale': 4.0, 'seed': 202, 'queue': 'interactive', 'metadata': {'experiment_id': 'experiment_stylelock'}}
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+[empty] candidate 1: structure 4.0, emptiness 10.0, total 6.4 | issues: ['Kitchen counter, sink, stove, and fridge missing from left wall.', 'Window missing from right wall.']
+[empty] generating candidate 2 (seed 303, prompt variant 0)...
+Submitting generate job with body: {'prompt': 'Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 14 feet wide and 12 feet deep. The far/back wall has two windows. The right wall has one window. The left wall and the right wall have no other features. Completely empty room, bare walls, bare floor, no furniture, no curtains, no rugs, no plants, no wall art, no doors visible. Plain white walls, light wood floor, soft natural daylight, eye-level view.', 'negative_prompt': 'furniture, sofa, couch, chair, table, bed, shelf, bookshelf, cabinet, TV, rug, carpet, curtains, plants, artwork, paintings, lamp, chandelier, decorations, clutter, people, door, text, watermark, blurry, distorted geometry', 'width': 1024, 'height': 1024, 'steps': 50, 'cfg_scale': 4.0, 'seed': 303, 'queue': 'interactive', 'metadata': {'experiment_id': 'experiment_stylelock'}}
+  ...queued (queue position 1); waiting 2s
+  ...queued (queue position 1); waiting 4s
+  ...queued (queue position 1); waiting 8s
+  ...queued (queue position 1); waiting 15s
+  ...queued (queue position 1); waiting 15s
+[empty] candidate 2: structure 4.0, emptiness 10.0, total 6.4 | issues: ['Kitchen counter, sink, stove, and fridge missing from left wall.', 'Window missing from right wall.']
+[empty] generating candidate 3 (seed 404, prompt variant 1)...
+Submitting generate job with body: {'prompt': 'Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 14 feet wide and 12 feet deep. The far wall features two windows spaced apart. The left wall is solid with no windows or other features. The right wall has one window. Completely empty room, bare walls, bare floor, no furniture, no curtains, no rugs, no plants, no wall art, no doors visible. Plain white walls, light wood floor, soft natural daylight, eye-level view.', 'negative_prompt': 'furniture, sofa, couch, chair, table, bed, shelf, bookshelf, cabinet, TV, rug, carpet, curtains, plants, artwork, paintings, lamp, chandelier, decorations, clutter, people, door, text, watermark, blurry, distorted geometry', 'width': 1024, 'height': 1024, 'steps': 50, 'cfg_scale': 4.0, 'seed': 404, 'queue': 'interactive', 'metadata': {'experiment_id': 'experiment_stylelock'}}
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+[empty] candidate 3: structure 4.0, emptiness 10.0, total 6.4 | issues: ['Kitchen counter, sink, and stove missing from back wall.', 'Fridge missing from left wall.', 'Right wall window missing.']
+  tiebreak: A — Photo A matches the floor plan's back wall with two windows, while both photos are equally empty.
+[empty] BEST: img/runs/exp_fp7_kitchen/empty_candidate_0_seed101.png (structure 4.0, emptiness 10.0, total 6.4)
+[design] furnish instruction: Keep the exact camera angle, room shape, walls, windows, floor and lighting unchanged. Add a kitchen counter, sink, and stove along the back wall beneath the two windows, with the counter on the left,...
+[design] furnishing candidate 0 (seed 42, denoise 0.55)...
+  ...queued (queue position 1); waiting 2s
+  ...queued (queue position 1); waiting 4s
+  ...queued (queue position 1); waiting 8s
+  ...queued (queue position 1); waiting 15s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 0: placement 8.181818181818182, preservation 10.0, total 9.18
+[design]   issues: ['Two dining chairs (intended for the top side of the table) are missing.']
+[design] furnishing candidate 1 (seed 777, denoise 0.55)...
+  ...queued (queue position 1); waiting 2s
+  ...running (queue position None); waiting 4s
+  ...running (queue position None); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 1: placement 10.0, preservation 10.0, total 10.0
+[design]   issues: []
+[design] accepted at placement 10.0 / preservation 10.0 — no more edits.
+[design] BEST: img/runs/exp_fp7_kitchen/furnish_candidate_1_seed777.png (placement 10.0, preservation 10.0, total 10.0)
+
+=== pipeline done in 350.5s ===
+empty room : structure 4.0 / emptiness 10.0  → img/runs/exp_fp7_kitchen/final_empty_room.png
+design     : placement 10.0 / preservation 10.0  → img/runs/exp_fp7_kitchen/final_design.png
+report     : img/runs/exp_fp7_kitchen/pipeline_report.json
+
+summary updated → img/runs/experiments_summary.json
+
+########## exp_fp8_office: {'floorplan_path': 'img/floor_plan_8.png'} ##########
+=== stylelock floor-plan pipeline → img/runs/exp_fp8_office ===
+[empty] prompt variant 0: Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 11 feet wide and 10 feet deep. There is one win...
+[empty] prompt variant 1: Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 11 feet wide and 10 feet deep. The far (back) w...
+[empty] generating candidate 0 (seed 101, prompt variant 0)...
+Submitting generate job with body: {'prompt': 'Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 11 feet wide and 10 feet deep. There is one window centered on the back wall and one window on the left wall. Completely empty room, bare walls, bare floor, no furniture, no curtains, no rugs, no plants, no wall art, no doors visible. Plain white walls, light wood floor, soft natural daylight, eye-level view.', 'negative_prompt': 'furniture, sofa, couch, chair, table, bed, shelf, bookshelf, cabinet, TV, rug, carpet, curtains, plants, artwork, paintings, lamp, chandelier, decorations, clutter, people, door, text, watermark, blurry, distorted geometry', 'width': 1024, 'height': 1024, 'steps': 50, 'cfg_scale': 4.0, 'seed': 101, 'queue': 'interactive', 'metadata': {'experiment_id': 'experiment_stylelock'}}
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+[empty] candidate 0: structure 10.0, emptiness 10.0, total 10.0 | issues: []
+[empty] candidate 0 clears the early-stop bar, stopping the search.
+[empty] BEST: img/runs/exp_fp8_office/empty_candidate_0_seed101.png (structure 10.0, emptiness 10.0, total 10.0)
+[design] furnish instruction: Keep the exact camera angle, room shape, walls, windows, floor and lighting unchanged. Add a desk against the back wall, centered under the window, with an office chair placed in front of it facing th...
+[design] furnishing candidate 0 (seed 42, denoise 0.55)...
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+  ...running (queue position None); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 0: placement 10.0, preservation 10.0, total 10.0
+[design]   issues: []
+[design] furnishing candidate 1 (seed 777, denoise 0.55)...
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+  ...running (queue position None); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 1: placement 10.0, preservation 10.0, total 10.0
+[design]   issues: []
+[design] accepted at placement 10.0 / preservation 10.0 — no more edits.
+[design] BEST: img/runs/exp_fp8_office/furnish_candidate_0_seed42.png (placement 10.0, preservation 10.0, total 10.0)
+
+=== pipeline done in 177.7s ===
+empty room : structure 10.0 / emptiness 10.0  → img/runs/exp_fp8_office/final_empty_room.png
+design     : placement 10.0 / preservation 10.0  → img/runs/exp_fp8_office/final_design.png
+report     : img/runs/exp_fp8_office/pipeline_report.json
+
+summary updated → img/runs/experiments_summary.json

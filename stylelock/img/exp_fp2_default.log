@@ -1,0 +1,39 @@
+
+########## exp_fp2_default: {'floorplan_path': 'img/floor_plan_2.png'} ##########
+=== stylelock floor-plan pipeline → img/runs/exp_fp2_default ===
+[empty] prompt variant 0: Photorealistic wide-angle interior photograph of a completely empty room. The room is a square, approximately 20 feet by 20 feet. There are two large windows on...
+[empty] prompt variant 1: Photorealistic wide-angle interior photograph of a completely empty room. The room is a nearly square space, approximately 20 feet by 20 feet. The far wall feat...
+[empty] generating candidate 0 (seed 101, prompt variant 0)...
+Submitting generate job with body: {'prompt': 'Photorealistic wide-angle interior photograph of a completely empty room. The room is a square, approximately 20 feet by 20 feet. There are two large windows on the back wall, three windows on the left wall, and a built-in brick/stone fireplace centered on the right wall. Completely empty room, bare walls, bare floor, no furniture, no curtains, no rugs, no plants, no wall art, no doors visible. Plain white walls, light wood floor, soft natural daylight, eye-level view.', 'negative_prompt': 'furniture, sofa, couch, chair, table, bed, shelf, bookshelf, cabinet, TV, rug, carpet, curtains, plants, artwork, paintings, lamp, chandelier, decorations, clutter, people, door, text, watermark, blurry, distorted geometry', 'width': 1024, 'height': 1024, 'steps': 50, 'cfg_scale': 4.0, 'seed': 101, 'queue': 'interactive', 'metadata': {'experiment_id': 'experiment_stylelock'}}
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+[empty] candidate 0: structure 10.0, emptiness 10.0, total 10.0 | issues: []
+[empty] candidate 0 clears the early-stop bar, stopping the search.
+[empty] BEST: img/runs/exp_fp2_default/empty_candidate_0_seed101.png (structure 10.0, emptiness 10.0, total 10.0)
+[design] furnish instruction: Keep the exact camera angle, room shape, walls, windows, fireplace, floor and lighting unchanged. Add a sofa against the left wall, facing right toward the fireplace. Place another sofa in the center ...
+[design] furnishing candidate 0 (seed 42, denoise 0.55)...
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+  ...running (queue position None); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 0: placement 10.0, preservation 10.0, total 10.0
+[design]   issues: []
+[design] furnishing candidate 1 (seed 777, denoise 0.55)...
+  ...queued (queue position 1); waiting 2s
+  ...queued (queue position 1); waiting 4s
+  ...running (queue position None); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 1: placement 9.090909090909092, preservation 10.0, total 9.59
+[design]   issues: ['Side table to the right of the center sofa is missing.']
+[design] accepted at placement 10.0 / preservation 10.0 — no more edits.
+[design] BEST: img/runs/exp_fp2_default/furnish_candidate_0_seed42.png (placement 10.0, preservation 10.0, total 10.0)
+
+=== pipeline done in 198.0s ===
+empty room : structure 10.0 / emptiness 10.0  → img/runs/exp_fp2_default/final_empty_room.png
+design     : placement 10.0 / preservation 10.0  → img/runs/exp_fp2_default/final_design.png
+report     : img/runs/exp_fp2_default/pipeline_report.json
+
+summary updated → img/runs/experiments_summary.json

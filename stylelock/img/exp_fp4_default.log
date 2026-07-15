@@ -1,0 +1,59 @@
+
+########## exp_fp4_default: {'floorplan_path': 'img/floor_plan_4.png'} ##########
+=== stylelock floor-plan pipeline → img/runs/exp_fp4_default ===
+[empty] prompt variant 0: Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 20 feet wide by 14 feet deep. The far/back wall...
+[empty] prompt variant 1: Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 20 feet wide by 14 feet deep. The far (back) wa...
+[empty] generating candidate 0 (seed 101, prompt variant 0)...
+Submitting generate job with body: {'prompt': 'Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 20 feet wide by 14 feet deep. The far/back wall features a built-in brick or stone fireplace centered between two windows. The left wall has two windows, and the right wall has one window. Completely empty room, bare walls, bare floor, no furniture, no curtains, no rugs, no plants, no wall art, no doors visible. Plain white walls, light wood floor, soft natural daylight, eye-level view.', 'negative_prompt': 'furniture, sofa, couch, chair, table, bed, shelf, bookshelf, cabinet, TV, rug, carpet, curtains, plants, artwork, paintings, lamp, chandelier, decorations, clutter, people, door, text, watermark, blurry, distorted geometry', 'width': 1024, 'height': 1024, 'steps': 50, 'cfg_scale': 4.0, 'seed': 101, 'queue': 'interactive', 'metadata': {'experiment_id': 'experiment_stylelock'}}
+  ...queued (queue position 1); waiting 2s
+  ...queued (queue position 1); waiting 4s
+  ...running (queue position None); waiting 8s
+[empty] candidate 0: structure 4.0, emptiness 10.0, total 6.4 | issues: ['Left and right walls in the photo lack the windows shown on the floor plan.', 'Only two windows are visible in the photo, but the plan shows four windows on the left and right walls combined.']
+[empty] generating candidate 1 (seed 202, prompt variant 1)...
+Submitting generate job with body: {'prompt': 'Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 20 feet wide by 14 feet deep. The far (back) wall features a built-in brick or stone fireplace centered between two windows. The left wall has two evenly spaced windows, while the right wall has one window located toward the back corner. Completely empty room, bare walls, bare floor, no furniture, no curtains, no rugs, no plants, no wall art, no doors visible. Plain white walls, light wood floor, soft natural daylight, eye-level view.', 'negative_prompt': 'furniture, sofa, couch, chair, table, bed, shelf, bookshelf, cabinet, TV, rug, carpet, curtains, plants, artwork, paintings, lamp, chandelier, decorations, clutter, people, door, text, watermark, blurry, distorted geometry', 'width': 1024, 'height': 1024, 'steps': 50, 'cfg_scale': 4.0, 'seed': 202, 'queue': 'interactive', 'metadata': {'experiment_id': 'experiment_stylelock'}}
+  ...queued (queue position 1); waiting 2s
+  ...queued (queue position 1); waiting 4s
+  ...queued (queue position 1); waiting 8s
+  ...queued (queue position 1); waiting 15s
+  ...queued (queue position 1); waiting 15s
+[empty] candidate 1: structure 4.0, emptiness 10.0, total 6.4 | issues: ['Left wall in photo has only one window, but plan shows two.', 'Right wall in photo has only one window, but plan shows none.', 'Window count and placement on side walls do not match the plan.']
+[empty] generating candidate 2 (seed 303, prompt variant 0)...
+Submitting generate job with body: {'prompt': 'Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 20 feet wide by 14 feet deep. The far/back wall features a built-in brick or stone fireplace centered between two windows. The left wall has two windows, and the right wall has one window. Completely empty room, bare walls, bare floor, no furniture, no curtains, no rugs, no plants, no wall art, no doors visible. Plain white walls, light wood floor, soft natural daylight, eye-level view.', 'negative_prompt': 'furniture, sofa, couch, chair, table, bed, shelf, bookshelf, cabinet, TV, rug, carpet, curtains, plants, artwork, paintings, lamp, chandelier, decorations, clutter, people, door, text, watermark, blurry, distorted geometry', 'width': 1024, 'height': 1024, 'steps': 50, 'cfg_scale': 4.0, 'seed': 303, 'queue': 'interactive', 'metadata': {'experiment_id': 'experiment_stylelock'}}
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+[empty] candidate 2: structure 7.0, emptiness 10.0, total 8.2 | issues: ['The plan shows two windows on each side wall, but the photo shows no windows on the left or right walls—only on the back wall. All other features and geometry are correct.']
+[empty] generating candidate 3 (seed 404, prompt variant 1)...
+Submitting generate job with body: {'prompt': 'Photorealistic wide-angle interior photograph of a completely empty room. The room is rectangular, approximately 20 feet wide by 14 feet deep. The far (back) wall features a built-in brick or stone fireplace centered between two windows. The left wall has two evenly spaced windows, while the right wall has one window located toward the back corner. Completely empty room, bare walls, bare floor, no furniture, no curtains, no rugs, no plants, no wall art, no doors visible. Plain white walls, light wood floor, soft natural daylight, eye-level view.', 'negative_prompt': 'furniture, sofa, couch, chair, table, bed, shelf, bookshelf, cabinet, TV, rug, carpet, curtains, plants, artwork, paintings, lamp, chandelier, decorations, clutter, people, door, text, watermark, blurry, distorted geometry', 'width': 1024, 'height': 1024, 'steps': 50, 'cfg_scale': 4.0, 'seed': 404, 'queue': 'interactive', 'metadata': {'experiment_id': 'experiment_stylelock'}}
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+[empty] candidate 3: structure 7.0, emptiness 10.0, total 8.2 | issues: ['Left wall in photo has only one window, but plan shows two windows on that wall.', 'Right wall in photo has one window, which matches the plan.']
+  tiebreak: A — Photo A matches the floor plan's structure with two windows flanking a central fireplace on the far wall, and the room is completely empty.
+[empty] BEST: img/runs/exp_fp4_default/empty_candidate_2_seed303.png (structure 7.0, emptiness 10.0, total 8.2)
+[design] furnish instruction: Keep the exact camera angle, room shape, walls, windows, fireplace, floor and lighting unchanged. Add a sofa along the left wall, facing right toward the center of the room. Add another sofa along the...
+[design] furnishing candidate 0 (seed 42, denoise 0.55)...
+  ...queued (queue position 1); waiting 2s
+  ...queued (queue position 1); waiting 4s
+  ...queued (queue position 1); waiting 8s
+  ...queued (queue position 1); waiting 15s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 0: placement 10.0, preservation 10.0, total 10.0
+[design]   issues: []
+[design] furnishing candidate 1 (seed 777, denoise 0.55)...
+  ...running (queue position None); waiting 2s
+  ...running (queue position None); waiting 4s
+  ...running (queue position None); waiting 8s
+  ...running (queue position None); waiting 15s
+  ...running (queue position None); waiting 15s
+[design] candidate 1: placement 10.0, preservation 10.0, total 10.0
+[design]   issues: []
+[design] accepted at placement 10.0 / preservation 10.0 — no more edits.
+[design] BEST: img/runs/exp_fp4_default/furnish_candidate_0_seed42.png (placement 10.0, preservation 10.0, total 10.0)
+
+=== pipeline done in 321.6s ===
+empty room : structure 7.0 / emptiness 10.0  → img/runs/exp_fp4_default/final_empty_room.png
+design     : placement 10.0 / preservation 10.0  → img/runs/exp_fp4_default/final_design.png
+report     : img/runs/exp_fp4_default/pipeline_report.json
+
+summary updated → img/runs/experiments_summary.json

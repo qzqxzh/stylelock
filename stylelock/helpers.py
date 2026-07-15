@@ -6,7 +6,10 @@ from langchain_core.messages import HumanMessage
 
 load_dotenv()
 TOKEN = os.environ["OPENAI_TOKEN"]   # your OpenAI API key in .env
-MODEL = "gpt-4o-mini"                # handles both text and vision
+MODEL = os.environ.get("BRAIN_MODEL", "gpt-4o-mini")    # text-only chains
+# vision needs real spatial reasoning (judging rooms against floor plans);
+# gpt-4o-mini scores everything ~the same, gpt-4.1 discriminates reliably
+VISION_MODEL = os.environ.get("VISION_MODEL", "gpt-4.1")
 
 
 def make_brain(temperature=0.7, max_tokens=2048):
@@ -32,7 +35,7 @@ def _img_block(path):
 
 def _vision(content, max_tokens=1500, temperature=0):
     brain = ChatOpenAI(
-        model=MODEL,
+        model=VISION_MODEL,
         api_key=TOKEN,
         temperature=temperature,
         max_tokens=max_tokens,
@@ -41,13 +44,13 @@ def _vision(content, max_tokens=1500, temperature=0):
     return reply.content.strip()
 
 
-def look_at_image(image_path, question, max_tokens=1500):
-    return _vision([{"type": "text", "text": question}, _img_block(image_path)], max_tokens)
+def look_at_image(image_path, question, max_tokens=1500, temperature=0):
+    return _vision([{"type": "text", "text": question}, _img_block(image_path)], max_tokens, temperature)
 
 
-def look_at_images(image_paths, question, max_tokens=2000):
+def look_at_images(image_paths, question, max_tokens=2000, temperature=0):
     """Ask about SEVERAL images at once (useful for identity: original vs edited)."""
-    return _vision([{"type": "text", "text": question}] + [_img_block(p) for p in image_paths], max_tokens)
+    return _vision([{"type": "text", "text": question}] + [_img_block(p) for p in image_paths], max_tokens, temperature)
 
 
 def extract_json(text):
@@ -67,5 +70,6 @@ def extract_json(text):
     snippet = re.sub(r'\bTrue\b', 'true', snippet)
     snippet = re.sub(r'\bFalse\b', 'false', snippet)
     snippet = re.sub(r'\bNone\b', 'null', snippet)
+    snippet = re.sub(r',\s*([}\]])', r'\1', snippet)   # models love trailing commas
 
     return json.loads(snippet)
